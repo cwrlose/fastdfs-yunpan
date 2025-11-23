@@ -1,0 +1,3 @@
+/home/cwr/graph-bed-shared-cloud/src/build/CMakeFiles/rebuild_cache.dir
+/home/cwr/graph-bed-shared-cloud/src/build/CMakeFiles/edit_cache.dir
+/home/cwr/graph-bed-shared-cloud/src/build/CMakeFiles/tc_http_server.dir
